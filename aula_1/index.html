@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 1</title>
+
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        header{
+            background-color: rgb(76, 207, 164);
+            padding: 20px;
+            color: white;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        header:hover{
+            background-color: rgb(182, 211, 51);
+            color: black;
+            transition: 0.5s;
+        }
+
+        .ord{
+            background-color: black;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        li{
+            border-radius: 5px;
+            width: 50%;
+        }
+
+        #um:hover{
+            background-color: white;
+            color: black;
+            transition: 0.5s;
+        }
+
+        #dois:hover{
+            background-color: pink;
+            color: black;
+            transition: 0.5s;
+        }
+
+        #tres:hover{
+            background-color: orange;
+            color: black;
+            transition: 0.5s;
+        }
+
+        .nord{
+            margin-top: 25px;
+            background-color: rgb(255, 115, 115);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .fei{
+            height: 150px;
+            width: 200px;
+            border-radius: 10px;
+            align-items: center;
+        }
+
+        .fei:hover{
+            color: white;
+            opacity: 0.3;
+            transition: 0.5s;
+        }
+
+        .gatinho{
+            display: flex;
+            justify-content: space-around;
+            gap: 45px;
+        }
+
+        .gatinho img{
+            height: 250px;
+            width: 250px;
+            border-radius: 10px;
+            align-items: center;
+        }
+
+        .gatinho img:hover{
+            width: 280px;
+            height: 280px;
+            color: white;
+            opacity: 0.3;
+            transition: 0.8s;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aula 1</h1>
+        <p><b>Listas ordenadas/não ordenadas</b></p>
+    </header>
+    
+    <h2>Exemplos de listas</h2>
+    <p>Aqui temos alguns exemplos de lista</p>
+
+    <div class="ord">
+        <h3>Lista Ordenada</h3>
+
+        <ol>
+            <li id="um">Branco</li>
+            <li id="dois">Rosa</li>
+            <li id="tres">Laranja</li>
+        </ol>
+    </div>
+
+    <div class="nord">
+        <h3>Lista Não Ordenada</h3>
+
+        <ul>
+            <li id="quatro">Melão</li>
+            <li id="cinco">Morango</li>
+            <li id="seis">Maçã</li>
+        </ul>
+    </div>
+
+    <h2>Exemplos de Imagens</h2>
+
+    <div class="gatinho">
+
+        <div id="sete">
+            <img src="../img/img-0114.avif" alt="Gatinho Laranja">
+        </div>
+        
+
+        <div id="oito">
+            <img src="..//img/gato-animal-covid-19-scaled.webp" alt="Gatinho Tigrado">
+        </div>
+        
+        <div id="nove">
+            <img src="../img/images.jpg" alt="Gato Gordo">
+        </div>
+    </div>
+
+
+    <h2>Exemplos de links</h2>
+
+    <a href="https://portal.fei.edu.br/" class="fei">
+        <img src="../img/fei.png" alt="">
+    </a>
+    
+    <h2>Exemplos de Iframe</h2>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.648556951348!2d-46.58197282388433!3d-23.724241178688285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce4158ef9c7c05%3A0x776b798985695f52!2sFEI%20Campus%20S%C3%A3o%20Bernardo%20do%20Campo!5e0!3m2!1spt-BR!2sbr!4v1787189178439!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+</body>
+</html>
