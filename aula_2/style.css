@@ -1,0 +1,77 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header{
+    padding: 10px;
+    color: black;
+    border-radius: 10px;
+    text-align: center;
+}
+
+header:hover{
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    color: white;
+    transition: 1s;
+    text-align: justify;
+    margin-left: 50px;
+    margin-right: 50px;
+    opacity: 100%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    gap: 45px;
+    margin-bottom: 10px; 
+}
+
+nav a{
+    background-color: rgb(0, 197, 171);
+    padding: 5px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+nav a:hover{
+    background-color: aquamarine;
+    font-weight: normal;
+    transition: 0.2s;
+    width: 7%;
+    padding: 10px;
+}
+
+main{
+    margin-top: 20px;
+}
+
+div:hover{
+    font-weight: bolder;
+    padding: 7px;
+    transition: 0.2s;
+    }
+
+.um{
+    color: white;
+    background-color: red;
+    padding: 2px;
+    border-radius: 10px;
+    text-align: center;
+    margin-left: 90px;
+    margin-right: 90px;
+}
+
+.dos{
+    color: white;
+    background-color: blue;
+    padding: 2px;
+    border-radius: 10px;
+    text-align: center;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-top: 10px;
+}
