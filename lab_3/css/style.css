@@ -1,0 +1,100 @@
+body{
+    background-color: lightgray;
+    text-align: center;
+    align-items: center;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: bisque;
+    padding: 15px;
+    border: 2px solid black;
+    color: darkgreen;
+}
+
+header img{
+    width: 150px;
+}
+
+header h1{
+    padding-top: 30px;
+}
+
+nav{
+    background-color: lightskyblue;
+    padding: 7px;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+nav a{
+    text-decoration: none;
+    color: darkred;
+}
+
+.intro p{
+    color: indigo;
+}
+
+.livros img{
+    width: 230px;
+    height: 280px;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.frame{
+    margin-top: 40px;
+}
+
+.frame iframe{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.contatos{
+    padding-top: 40px;
+}
+
+.contatos table{
+    position: relative;
+    left: 840px;
+    border: dashed 5px red;
+}
+
+.contatos td, th{
+    padding: 8px;
+}
+
+.contatos th{
+    color: red;
+}
+
+.consulta{
+    background-color: yellow;
+    width: 25%;
+    margin-right: 180px;
+    text-align: justify;
+    padding-bottom: 1px;
+}
+
+.consulta a{
+    margin-left: 100px;
+    color: darkred;
+    font-weight: bold;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: bisque;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+footer img{
+    width: 75px;
+    height: 75px;
+}
