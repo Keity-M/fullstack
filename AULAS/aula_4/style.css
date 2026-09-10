@@ -2,13 +2,39 @@
   display: grid;
   grid-template-columns: auto auto auto;
   background-color: dodgerblue;
-  padding: 5px;
-  gap: 5px;
+  gap: 10px;
+  justify-content: space-between;
+  height: 600px;
+  align-items: center;
 }
-.container div {
+
+div div {
   background-color: #f1f1f1;
   color: #000;
   padding: 10px;
   font-size: 30px;
   text-align: center;
+}
+
+.topo{
+    background-color: bisque;
+    height: 200px;
+    display: grid;
+    grid-template-columns: 200px 400px 200px;
+    gap: 10px 10px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.menu{
+    background-color: aquamarine;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: center;
+    column-gap: 20px;
+}
+
+.sessao{
+    background-color: bisque;
+    
 }
