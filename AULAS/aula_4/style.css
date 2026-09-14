@@ -1,3 +1,7 @@
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 .container {
   display: grid;
   grid-template-columns: auto auto auto;
@@ -8,12 +12,12 @@
   align-items: center;
 }
 
-div div {
-  background-color: #f1f1f1;
-  color: #000;
-  padding: 10px;
-  font-size: 30px;
-  text-align: center;
+div div{
+    background-color: dodgerblue;
+    padding: 10px;
+    color: whitesmoke;
+    text-align: center;
+    border-radius: 2px;
 }
 
 .topo{
@@ -29,12 +33,54 @@ div div {
 .menu{
     background-color: aquamarine;
     display: grid;
-    grid-template-columns: auto auto auto auto;
+    grid-template-columns: auto auto auto auto auto;
     justify-content: center;
     column-gap: 20px;
 }
 
 .sessao{
     background-color: bisque;
-    
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px 20px;
+    margin: 10px;
+}
+
+#d1{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+
+#d2{
+    grid-row-start: 2;
+    grid-row-end: 5;
+}
+
+#sessao_2{
+  background-color: blueviolet;
+  gap: 5px;
+  display: grid;
+  grid-template-areas: 'topo topo topo'
+  'menu principal direito'
+  'menu rodape rodape';
+}
+
+#s1{
+  grid-area: topo;
+}
+
+#s2{
+  grid-area: menu;
+}
+
+#s3{
+  grid-area: principal;
+}
+
+#s4{
+  grid-area: direito;
+}
+
+#s5{
+  grid-area: rodape;
 }
