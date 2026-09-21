@@ -1,0 +1,99 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAF7F2;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+nav{
+    display: flex;
+}
+
+hr{
+    color: #EDE3D3;
+}
+
+main{
+    text-align: center;
+}
+
+main img{
+    margin-top: 50px;
+}
+
+#discr{
+    color: #D97757;
+}
+
+#bio{
+    margin-left: 180px;
+    margin-right: 180px;
+}
+
+#bt_um{
+    padding: 15px;
+    border-radius: 25px;
+    color: white;
+    background-color: #3F6C51;
+    border: solid #3F6C51 1px;
+}
+
+#bt_dois{
+    padding: 15px;
+    border-radius: 25px;
+    color: #3F6C51;
+    border: solid #3F6C51 1px;
+}
+
+.um{
+    background-color: white;
+    display: flex;
+    margin-top: 50px;
+}
+
+.um div{
+    padding: 50px 50px 50px 50px;
+}
+
+#sobre p{
+    padding-right: 80px;
+}
+
+#habilit p{
+    background-color: #EFE7DB;
+    font-weight: bold;
+    padding: 5px;
+    text-align: center;
+    border-radius: 15px;
+    color: #3F6C51;
+}
+
+.dois{
+    margin-top: 50px;
+    text-align: center;
+}
+
+.dois div{
+    margin-top: 50px;
+    background-color: white;
+    width: 500px;
+    text-align: justify;
+}
+
+.dois div img{
+    display: flex;
+    justify-content: start;
+}
+
+#tag{
+    background-color: #EFE7DB;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    color: #3F6C51;
+}
