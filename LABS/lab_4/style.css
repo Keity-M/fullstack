@@ -12,6 +12,7 @@ header{
 
 nav{
     display: flex;
+    gap: 10px;
 }
 
 hr{
@@ -24,6 +25,12 @@ main{
 
 main img{
     margin-top: 50px;
+}
+
+.botao{
+    display: inline-flex;
+    justify-content: center;
+    gap: 20px;
 }
 
 #discr{
@@ -50,18 +57,14 @@ main img{
     border: solid #3F6C51 1px;
 }
 
+
 .um{
     background-color: white;
     display: flex;
     margin-top: 50px;
 }
 
-.um div{
-    padding: 50px 50px 50px 50px;
-}
-
-#sobre p{
-    padding-right: 80px;
+#habilit{
 }
 
 #habilit p{
@@ -82,7 +85,10 @@ main img{
     margin-top: 50px;
     background-color: white;
     width: 500px;
+    height: 420px;
     text-align: justify;
+    border: solid 1px #EDE3D3;
+    border-radius: 15px;
 }
 
 .dois div img{
@@ -91,9 +97,11 @@ main img{
 }
 
 #tag{
+    display: inline;
+    padding: 7px;
     background-color: #EFE7DB;
     font-weight: bold;
     text-align: center;
     border-radius: 15px;
-    color: #3F6C51;
+    color: #8B4B3A;
 }
