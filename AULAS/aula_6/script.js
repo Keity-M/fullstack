@@ -31,3 +31,13 @@ function mult(a, b){
 
 console.log(soma(8,4));
 console.log(mult(8,4));
+
+function increm(){
+    let numero = document.getElementById("n1").value;
+
+    let resp = "";
+    for (let i = 0; i <= numero; i++){
+        resp += i + "";
+    }
+    document.getElementById("r2").innerHTML = resp;
+}
