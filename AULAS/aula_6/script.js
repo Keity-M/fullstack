@@ -3,8 +3,6 @@ console.log(document.getElementById("nome").innerHTML);
 document.getElementById("nome").innerHTML = "Keity"
 
 
-
-
 function imprimir(){
     let x = document.getElementById("i1").value;
     console.log(x);
