@@ -4,9 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aula 9</title>
+    <script type="text/javascript" src="../server.js"></script>
 </head>
 <body>
     <h1>Servidor</h1> 
     <small>Keity Silva</small>
+
+    <h2>Exemplo de GET</h2>
+    <form action="/cadastrar_get" method="get">
+        <p>Nome: <input type="text" name="nome"></p>
+        <p>Sobrenome: <input type="text" name="sobrenome"></p>
+        <p>Email: <input type="email" name="email"></p>
+        <p>Senha: <input type="password" name="senha"></p>
+        <input type="submit" value="Cadastrar com GET">
+    </form>
+
+    <h2>Exemplo de POST</h2>
+    <form action="/cadastrar" method="post">
+        <p>Nome: <input type="text" name="nome"></p>
+        <p>Sobrenome: <input type="text" name="sobrenome"></p>
+        <p>Email: <input type="email" name="email"></p>
+        <p>Senha: <input type="password" name="senha"></p>
+        <input type="submit" value="Cadastrar com POST" formmethod="post">
+        <input type="submit" value="Cadastrar com GET" formmethod="get">
+    </form>
+    
 </body>
 </html>
