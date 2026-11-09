@@ -2,7 +2,12 @@ let  colors = require("colors");
 let http = require("http");
 let express = require("express");
 const console = require("console");
-let bodyParser = require("body-parser")
+let bodyParser = require("body-parser");
+let mongodb = require("mongodb");
+
+const MongoClient = mongodb.MongoClient;
+const uri = 'mongodb://localhost:27017';
+const client = new MongoClient(uri, { useNewUrlParser: true });
 
 let app = express();
 app.use(express.static("./public"));
@@ -26,11 +31,7 @@ app.get("/cadastrar_get", function(req, res){
     let senha = req.query.senha;
 
     console.log(nome, sobrenome, email, senha);
-
-    res.render("resposta.ejs"
-        {nome_template: nome, sobrenome_teplate: sobrenome}
-    );
-})
+});
 
 app.post("/cadastrar", function(req, res){
     let nome = req.body.nome;
