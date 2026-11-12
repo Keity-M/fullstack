@@ -59,3 +59,8 @@ app.post("/cadastrar_usuario", function(req, resp) {
       };
     });
   });
+
+app.get("/for", function(req, res){
+  let qtde = req.query.qtde;
+  res.render("for.ejs", {qtde: qtde})
+})

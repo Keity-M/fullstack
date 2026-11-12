@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de FOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Resposta FOR</h1>
+
+    <section>
+        <!--%= qtde %-->
+
+        <% for(let i=1; i<qtde; i++) { %>
+        <div> <%= i %> </div>
+        <% } %>
+    </section>
+
+    <% for(let i=0; i<itens.lenght; i++) { %>
+        
+        <% itens[i].db_nome %>
+        <% itens[i].db_login %>
+        <% itens[i].db_senha %>
+
+    <% } %>
+    
+</body>
+</html>
