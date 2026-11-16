@@ -60,7 +60,64 @@ app.post("/cadastrar_usuario", function(req, resp) {
     });
   });
 
-app.get("/for", function(req, res){
+app.post("/logar_usuario", function(req, resp) {
+  let login = req.body.login;
+  let senha = req.body.senha;
+
+  let data = {db_login: login, db_senha: senha};
+
+  usuarios.find(data).toArray(function(err, itens) {
+    console.log(itens);
+    if(err){
+      resp.render('resposta_usuario.ejs', {resposta: "Erro ao buscar usuário!"})
+    }else if(itens.length == 0){
+      resp.render('resposta_usuario.ejs', {resposta: "Usuário ou senha não encontrado!"})
+    }else{
+      resp.render('resposta_usuario.ejs', {resposta: "Usuário logado com sucesso!"})
+    }
+})
+})
+
+///////////////////////////
+
+app.post("/editar_usuario", async function(req, resp){
+  let login = req.body.login;
+  let senha = req.body.senha;
+  let novasenha = req.body.novasenha;
+
+  let data = {db_login: login, db_senha: senha};
+  let newdata = {$set: {db_senha: novasenha}};
+
+  const result = await usuarios.updateOne(data, newdata);
+  console.log(result);
+
+  if(result.metchedCount == 0){
+    resp.render('resposta_usuario.ejs', {resposta: "Usuário ou senha não encontrado!"})
+  }else{
+    resp.render('resposta_usuario.ejs', {resposta: "Senha atualizada com sucesso!"})
+  }
+})
+
+app.post("/remover_usuario", async function(req, resp){
+
+  let login = req.body.login;
+  let senha = req.body.senha;
+  let data = {db_login: login, db_senha: senha};
+
+  const result = await usuarios.updateOne(data);
+  console.log(result);
+
+  if(result.metchedCount == 0){
+    resp.render('resposta_usuario.ejs', {resposta: "Usuário ou senha não encontrado!"})
+  }else{
+    resp.render('resposta_usuario.ejs', {resposta: "Usuário removido com sucesso!"})
+  }
+
+})
+
+//////////////////////////
+
+app.post("/for", function(req, res){
   let qtde = req.query.qtde;
   res.render("for.ejs", {qtde: qtde})
 })
