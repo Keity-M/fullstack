@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia</title>
+    <link rel="stylesheet" href="public/style.css">
+</head>
+<body>
+    <h1>Academia</h1>
+
+    <img src="icone.svg" width="400">
+
+    <div class="dados">
+        <form action="/dados" method="get">
+            <p>Aluno: <input type="text" name="aluno"></p>
+
+            <p>Exercício: <input type="text" name="ex"></p>
+
+            <p>Carga (kg): <input type="number" name="carga"></p>
+
+            <br>
+
+            <button type="submit">Salvar treino</button>
+        </form>
+    </div>
+
+    <% for(let i=0; i<itens.length; i++) { %>
+
+            <div class=bloco_treino">
+                <p>Aluno: <%= itens[i].db_titulo %> </p>
+                <p>Exercício: <%= itens[i].db_resumo %> </p>
+                <p>Carga: <%= itens[i].db_conteudo %></p>
+            </div>
+
+        <% } %>
+
+</body>
+</html>
