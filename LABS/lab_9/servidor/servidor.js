@@ -23,7 +23,7 @@ app.set('views', './views');
 let server = http.createServer(app);
 server.listen(80);
 
-console.log("Servidor rodando ...".rainbow);
+console.log("Servidor rodando ...");
 
 /////////////////////////////////
 

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teste</title>
+</head>
+<body>
+    <h1>CREATE</h1>
+    <form action="/criar" method="get">
+        <p>Nome:</p>
+        <input type="text" name="nome">
+        <p>Login:</p>
+        <input type="text" name="login">
+        <p>Senha:</p>
+        <input type="password" name="senha">
+    </form>
+
+    <h1>READ</h1>
+    <form action="/ler" method="post">
+        <p>Login:</p>
+        <input type="text" name="login">
+        <p>Senha:</p>
+        <input type="pass" name="senha">
+    </form>  
+    
+    <h1>UPDATE</h1>
+    <form action="/atualizar" method="post">
+        <p>Login:</p>
+        <input type="text" name="login">
+        <p>Senha:</p>
+        <input type="password" name="senha">
+        <p>Nova Senha:</p>
+        <input type="password" name="novasenha">
+    </form>
+
+</body>
+</html>
